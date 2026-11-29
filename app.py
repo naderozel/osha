@@ -99,7 +99,7 @@ st.markdown(
     """
     <style>
     .stApp { background: linear-gradient(135deg, #fff8ed 0%, #fff1e2 100%); }
-    h1, h2, h3 { color: #633d2c; }
+    .stApp, .stApp h1, .stApp h2, .stApp h3, .stApp p, .stApp label, .stApp span, .stApp li, .stApp [data-testid="stMarkdownContainer"], .stApp [data-testid="stMetricValue"], .stApp [data-testid="stMetricLabel"], .stApp [data-testid="stCaptionContainer"], .stApp button, .stApp input, .stApp textarea { color: #30231d !important; }
     [data-testid="stMetric"] {
         background: #ffffffb8; padding: 14px; border-radius: 14px;
         border: 1px solid #f1dfcc;
